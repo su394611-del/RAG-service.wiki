@@ -1,6 +1,6 @@
 # Security and Limitations
 
-**Educational proof of concept only.** This project has not received a comprehensive security review, adversarial test, load test or production deployment assessment.
+**Proof of concept only.** This project has not received a comprehensive security review, adversarial test, load test or production deployment assessment.
 
 ## Security boundaries
 
