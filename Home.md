@@ -2,7 +2,7 @@
 
 **Python 3.12 · FastAPI · Sentence Transformers · Qdrant · Semantic Cache · Local-first demo**
 
-This wiki documents the actual implementation in the accompanying GitHub repository: a **tenant-filtered retrieval service with extractive answering**. It is a RAG-oriented educational demonstration, **not an end-to-end generative LLM RAG application**. The service **does not call an LLM** to compose new answers.
+This wiki documents the actual implementation in the accompanying GitHub repository: a **tenant-filtered retrieval service with extractive answering**. It is a RAG-oriented demonstration; **it includes calls to a generative LLM or a no-LLM RAG application**.
 
 ## Project at a glance
 
@@ -46,4 +46,4 @@ py -3.12 -m venv .venv-rag
 
 ## Scope and provenance
 
-This wiki is derived from the uploaded Python source and notebook. The knowledge-base documents are **fictional examples**, the returned answer is **extractive**, and the package is not a validated production deployment.
+This wiki is derived from the Python source and notebook. The knowledge-base documents are **fictional examples**, the returned answer is **extractive**, and the package is not a validated production deployment.
