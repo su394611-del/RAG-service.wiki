@@ -46,4 +46,4 @@ py -3.12 -m venv .venv-rag
 
 ## Scope and provenance
 
-This wiki is derived from the Python source and notebook. The knowledge-base documents are **fictional examples**, the returned answer is **extractive**, and the package is not a validated production deployment.
+This wiki is derived from the Python source and notebook. The knowledge-base documents are **fictional examples**, the returned answer is **extractive*. This project is licensed under the Apache License, Version 2.0.© 2026 Sudhanshu Shukla · Licensed under the Apache License, Version 2.0
