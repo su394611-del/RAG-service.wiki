@@ -1,1 +1,2 @@
-Project scope: tenant-filtered **extractive retrieval demo**, not LLM-generated answers. Review [[Security-and-Limitations]] before deployment.
+Project scope: tenant-filtered **extractive retrieval demo**. Review [[Security and Limitations]] before deployment.
+This project is licensed under the Apache License, Version 2.0.© 2026 Sudhanshu Shukla · Licensed under the Apache License, Version 2.0.
