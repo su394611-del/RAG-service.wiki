@@ -62,7 +62,7 @@ flowchart LR
 
 - [ ] Scan source, notebook outputs, and commit history for secrets and personal data.
 - [ ] Confirm sample documents and screenshots are safe to publish.
-- [ ] Keep `.env` and real credentials out of source control; use `.env.example` only as a template.
+- [ ] Keep `.env` and real credentials out of source control.
 - [ ] Choose a license intentionally (none included in the uploaded project).
 - [ ] Do not claim production readiness, prompt-injection resistance, verified SOC2, or LLM generation.
 - [ ] Test on the intended OS/interpreter and verify dependency versions before publishing demonstrations.

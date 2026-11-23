@@ -10,7 +10,7 @@
 | `TENANT_B_API_KEY` | `create_app()` | unset | Must differ from tenant A key |
 | `RAG_ADMIN_API_KEY` | `create_app()` | unset = no `/v1/metrics` | Must differ from any tenant key |
 
-`.env.example` is for **illustration only**; the app does **not** load a `.env` file automatically. Set values in your terminal environment or implement your own secret-loading mechanism. Never commit real key values or rely on placeholder tokens for actual auth.
+The app does **not** load a `.env` file automatically. Set values in your terminal environment or implement your own secret-loading mechanism. Never commit real key values or rely on placeholder tokens for actual auth.
 
 ## Runtime defaults
 
