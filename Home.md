@@ -36,7 +36,7 @@ This wiki documents the actual implementation in the accompanying GitHub reposit
 
 ```powershell
 py -3.12 -m venv .venv-rag
-.\.venv-rag\Scripts\python.exe -m pip install -r requirements_rag_2026.txt
+.\.venv-rag\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv-rag\Scripts\python.exe .\RAG_Service_Corrected_2026_Diagnostics.py --doctor
 .\.venv-rag\Scripts\python.exe .\RAG_Service_Corrected_2026_Diagnostics.py --self-test
 .\.venv-rag\Scripts\python.exe .\RAG_Service_Corrected_2026_Diagnostics.py --demo

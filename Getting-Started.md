@@ -4,7 +4,7 @@
 
 - Python **3.12** recommended, with `pip` and internet for first-time embedding model download.
 - CPU embeddings work; CUDA is optional and requires a compatible CUDA-enabled PyTorch build.
-- Source code and `requirements_rag_2026.txt` from the main repository.
+- Source code and `requirements.txt` from the main repository.
 - The first real model run needs to download `BAAI/bge-small-en-v1.5` unless already cached.
 
 ## 2. Windows PowerShell — copy/paste
@@ -14,7 +14,7 @@ Run commands from the folder containing the `.py` files:
 ```powershell
 py -3.12 -m venv .venv-rag
 .\.venv-rag\Scripts\python.exe -m pip install --upgrade pip
-.\.venv-rag\Scripts\python.exe -m pip install -r requirements_rag_2026.txt
+.\.venv-rag\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv-rag\Scripts\python.exe -m pip check
 
 # Check dependencies (no model download)
@@ -34,7 +34,7 @@ Use `.venv-rag\Scripts\python.exe` directly if activation is blocked by PowerShe
 ```bash
 python3.12 -m venv .venv-rag
 . .venv-rag/bin/activate
-python -m pip install -r requirements_rag_2026.txt
+python -m pip install -r requirements.txt
 python RAG_Service_Corrected_2026_Diagnostics.py --self-test
 python RAG_Service_Corrected_2026_Diagnostics.py --demo
 ```

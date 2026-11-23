@@ -19,11 +19,11 @@ This self-test **requires NumPy** but does not require downloading the real embe
 
 ```powershell
 python -m py_compile RAG_Service_Corrected_2026_Diagnostics.py RAG_Service_Corrected_2026_Windows.py rag_fixed_v2.py
-python scripts/validate_docs.py
+python -m json.tool RAG_Service_Corrected_2026_Diagnostics.ipynb > $null
 python RAG_Service_Corrected_2026_Diagnostics.py --doctor
 ```
 
-The docs validator checks that linked wiki pages, Mermaid fences and standalone diagram files exist and that the notebook parses as JSON.
+The JSON check verifies that the notebook can be parsed. Preview wiki links and Mermaid diagrams in the GitHub Wiki.
 
 ## Integration test plan (not supplied as passing tests)
 
@@ -48,5 +48,4 @@ Record machine CPU/GPU, PyTorch build, embedding model version, dataset size, `t
 
 - Python sources: syntax-compiled and offline self-test executed in the packaging environment.
 - Notebook: JSON validity checked.
-- Wiki pages and Mermaid fence structure: checked by included validation script.
 - End-to-end model download/Qdrant API integration: **not asserted** unless separately tested in an environment with all optional dependencies.

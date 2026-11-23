@@ -30,7 +30,7 @@ Given a text question and an authenticated tenant, retrieve relevant KB passages
 | `RAG_Service_Corrected_2026_Windows.py` | Windows-oriented implementation | `--self-test`, `--demo`, `--api` |
 | `rag_fixed_v2.py` | Earlier core implementation | `--self-test`, `--demo`, `--api` |
 | `RAG_Service_Corrected_2026_Diagnostics.ipynb` | Notebook walkthrough for main implementation | Select matching Python kernel; optional model demo |
-| `requirements_rag_2026.txt` | Runtime and notebook dependencies | `pip install -r requirements_rag_2026.txt` |
+| `requirements.txt` | Runtime and notebook dependencies | `pip install -r requirements.txt` |
 | `docs/wiki/*.md` | Wiki source | Publish to separate `.wiki.git` remote |
 | `docs/diagrams/*.mmd` | Editable diagram sources | Mermaid-compatible preview tooling |
 
